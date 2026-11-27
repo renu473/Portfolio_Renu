@@ -80,6 +80,39 @@
   links.forEach(a => a.addEventListener('click', () => setMenu(false)));
   addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
 
+  /* ── Certifications: show all / fewer ── */
+  const certBtn = document.getElementById('certs-toggle');
+  const certMore = document.getElementById('certs-more');
+  if (certBtn && certMore) {
+    certBtn.addEventListener('click', () => {
+      const open = certMore.hasAttribute('hidden');
+      certMore.toggleAttribute('hidden', !open);
+      certBtn.setAttribute('aria-expanded', String(open));
+      certBtn.textContent = open ? 'Show fewer certifications' : 'Show all certifications (+4)';
+    });
+  }
+
+  /* ── Contact form: opens the visitor's email app with the message filled in ── */
+  const form = document.getElementById('contact-form');
+  if (form) {
+    const note = document.getElementById('cf-note');
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const f = form.elements;
+      let ok = true;
+      ['name', 'email', 'message'].forEach(k => {
+        const bad = !f[k].value.trim() || (k === 'email' && !f[k].checkValidity());
+        f[k].setAttribute('aria-invalid', String(bad));
+        if (bad) ok = false;
+      });
+      if (!ok) { note.textContent = 'Please fill in your name, a valid email and a message.'; return; }
+      const subject = encodeURIComponent('Portfolio enquiry from ' + f.name.value.trim());
+      const body = encodeURIComponent(f.message.value.trim() + '\n\n— ' + f.name.value.trim() + ' (' + f.email.value.trim() + ')');
+      location.href = 'mailto:renusaraswat473@gmail.com?subject=' + subject + '&body=' + body;
+      note.textContent = 'Opening your email app… if nothing opens, write to renusaraswat473@gmail.com.';
+    });
+  }
+
   /* ── Pointer effects (skipped on touch / reduced motion) ── */
   if (!canHover || reduceMotion) return;
 

@@ -140,7 +140,7 @@ nav.scrolled {
 
 .hero-content { position: relative; z-index: 1; max-width: 900px; }
 .hero-tag {
-  font-family: 'DM Mono', monospace; font-size: 0.78rem;
+  font-family: 'DM Mono', monospace; font-size: 0.8rem;
   color: var(--accent); letter-spacing: 0.15em;
   border: 1px solid rgba(0,212,255,0.3); padding: 0.35rem 0.8rem;
   border-radius: 100px; display: inline-block; margin-bottom: 2rem;
@@ -202,7 +202,7 @@ nav.scrolled {
   animation: fadeUp 0.7s var(--ease) 0.86s both;
 }
 .hero-socials a {
-  font-family: 'DM Mono', monospace; font-size: 0.75rem;
+  font-family: 'DM Mono', monospace; font-size: 0.8rem;
   color: var(--muted); text-decoration: none;
   display: flex; align-items: center; gap: 0.4rem;
   transition: color 0.25s, transform 0.3s var(--ease);
@@ -214,7 +214,7 @@ nav.scrolled {
 /* ── SECTION SHARED ── */
 section { padding: 6rem 4rem; scroll-margin-top: 4rem; }
 .section-label {
-  font-family: 'DM Mono', monospace; font-size: 0.75rem;
+  font-family: 'DM Mono', monospace; font-size: 0.8rem;
   color: var(--accent); letter-spacing: 0.15em; margin-bottom: 0.75rem;
 }
 .section-title {
@@ -255,7 +255,7 @@ section { padding: 6rem 4rem; scroll-margin-top: 4rem; }
 .skill-card h3 { font-size: 1rem; font-weight: 700; margin-bottom: 0.75rem; }
 .skill-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .skill-tag {
-  font-family: 'DM Mono', monospace; font-size: 0.7rem;
+  font-family: 'DM Mono', monospace; font-size: 0.8rem;
   padding: 0.25rem 0.65rem; border-radius: 4px;
   background: rgba(0,212,255,0.08); border: 1px solid rgba(0,212,255,0.2);
   color: var(--accent);
@@ -291,13 +291,13 @@ section { padding: 6rem 4rem; scroll-margin-top: 4rem; }
   display: flex; align-items: flex-start; justify-content: space-between;
 }
 .project-number {
-  font-family: 'DM Mono', monospace; font-size: 0.7rem;
+  font-family: 'DM Mono', monospace; font-size: 0.8rem;
   color: var(--muted); letter-spacing: 0.1em;
   transition: color 0.3s;
 }
 .project-card:hover .project-number { color: var(--accent2); }
 .project-badge {
-  font-family: 'DM Mono', monospace; font-size: 0.65rem;
+  font-family: 'DM Mono', monospace; font-size: 0.8rem;
   padding: 0.2rem 0.6rem; border-radius: 100px;
   background: rgba(0,212,255,0.1); border: 1px solid rgba(0,212,255,0.25);
   color: var(--accent);
@@ -321,7 +321,7 @@ section { padding: 6rem 4rem; scroll-margin-top: 4rem; }
 .project-features li:hover::before { transform: translateX(4px); }
 .project-stack { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .stack-chip {
-  font-family: 'DM Mono', monospace; font-size: 0.68rem;
+  font-family: 'DM Mono', monospace; font-size: 0.8rem;
   padding: 0.2rem 0.55rem; border-radius: 4px;
   background: var(--surface); border: 1px solid var(--border); color: var(--muted);
   transition: color 0.25s, border-color 0.25s, transform 0.3s var(--ease);
@@ -356,7 +356,7 @@ section { padding: 6rem 4rem; scroll-margin-top: 4rem; }
 .timeline-item:hover::before { box-shadow: 0 0 0 5px rgba(0,212,255,0.15), 0 0 18px var(--accent); }
 .js .timeline-item.reveal:not(.visible)::before { scale: 0; }
 .timeline-date {
-  font-family: 'DM Mono', monospace; font-size: 0.75rem;
+  font-family: 'DM Mono', monospace; font-size: 0.8rem;
   color: var(--accent); margin-bottom: 0.5rem;
 }
 .timeline-role { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.25rem; }
@@ -389,7 +389,7 @@ section { padding: 6rem 4rem; scroll-margin-top: 4rem; }
 .edu-degree { font-size: 1rem; font-weight: 700; margin-bottom: 0.3rem; }
 .edu-school { color: var(--muted); font-size: 0.88rem; margin-bottom: 0.5rem; }
 .edu-year {
-  font-family: 'DM Mono', monospace; font-size: 0.72rem;
+  font-family: 'DM Mono', monospace; font-size: 0.8rem;
   color: var(--accent); letter-spacing: 0.05em;
 }
 
@@ -412,7 +412,7 @@ section { padding: 6rem 4rem; scroll-margin-top: 4rem; }
 }
 .cert-item:hover .cert-icon { transform: rotate(-10deg) scale(1.12); background: rgba(255,107,107,0.18); }
 .cert-name { font-size: 0.88rem; font-weight: 600; line-height: 1.4; }
-.cert-org { font-family: 'DM Mono', monospace; font-size: 0.7rem; color: var(--muted); margin-top: 0.2rem; }
+.cert-org { font-family: 'DM Mono', monospace; font-size: 0.8rem; color: var(--muted); margin-top: 0.2rem; }
 
 /* ── CONTACT ── */
 #contact { background: var(--bg); text-align: center; position: relative; overflow: hidden; }
@@ -443,7 +443,7 @@ section { padding: 6rem 4rem; scroll-margin-top: 4rem; }
 /* ── FOOTER ── */
 footer {
   text-align: center; padding: 2rem; border-top: 1px solid var(--border);
-  font-family: 'DM Mono', monospace; font-size: 0.72rem; color: var(--muted);
+  font-family: 'DM Mono', monospace; font-size: 0.8rem; color: var(--muted);
 }
 
 /* ── ANIMATIONS ── */
@@ -515,4 +515,36 @@ footer {
   .js .skill-card.reveal:not(.visible) .skill-tag { opacity: 1; }
   .js .timeline:not(.drawn)::before { transform: none; }
   .js .timeline-item.reveal:not(.visible)::before { scale: 1; }
+}
+
+
+/* ── ADDITIONS ── */
+.nav-links { gap: clamp(0.9rem, 1.8vw, 2rem); }
+.about-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; max-width: 1000px; }
+.about-text { color: var(--muted); line-height: 1.8; max-width: 62ch; }
+.about-text strong { color: var(--text); font-weight: 700; }
+.skill-tag.green { background: rgba(0,255,163,0.08); border-color: rgba(0,255,163,0.2); color: #00ffa3; }
+.subhead { font-size: 1.3rem; font-weight: 700; margin: 4rem 0 1.5rem; }
+.subhead span { color: var(--accent2); }
+.project-body .project-link { margin-right: 1.5rem; }
+.pack-list { list-style: none; margin: 0.8rem 0 0; }
+.pack-list li { color: var(--muted); font-size: 0.85rem; line-height: 1.6; padding: 0.2rem 0 0.2rem 1.1rem; position: relative; }
+.pack-list li::before { content: '✓'; position: absolute; left: 0; color: var(--accent); font-size: 0.8rem; }
+.certs-more { margin-top: 1rem; }
+.certs-more[hidden] { display: none; }
+#certs-toggle { cursor: pointer; font: inherit; }
+.contact-form { display: flex; flex-direction: column; gap: 0.5rem; text-align: left; margin: 0 auto 2.5rem; }
+.contact-form label { font-family: 'DM Mono', monospace; font-size: 0.8rem; color: var(--muted); margin-top: 0.6rem; }
+.contact-form input, .contact-form textarea {
+  background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+  padding: 0.85rem 1rem; color: var(--text); font: inherit; font-size: 0.95rem; width: 100%;
+}
+.contact-form input:focus, .contact-form textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(0,212,255,0.15); }
+.contact-form [aria-invalid="true"] { border-color: var(--accent3); }
+.contact-form .btn-primary { align-self: flex-start; margin-top: 1rem; border: 0; cursor: pointer; font: inherit; font-weight: 700; }
+.form-note { font-size: 0.85rem; color: var(--muted); min-height: 1.2em; margin-top: 0.5rem; }
+@media (max-width: 768px) {
+  .hero-orb { filter: blur(60px); }
+  .orb3 { display: none; }
+  .hero-ctas { flex-wrap: wrap; }
 }
